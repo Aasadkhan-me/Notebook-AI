@@ -166,7 +166,7 @@ def model_options(client):
 def client_for(key):
     from google import genai
     from google.genai import types
-    return genai.Client(api_key=key, http_options=types.HttpOptions(timeout=120_000))
+    return genai.Client(api_key=key, http_options=types.HttpOptions(timeout=600_000))
 
 
 def generate(client, model, passages, task, language='English', history=()):
